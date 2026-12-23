@@ -1,0 +1,40 @@
+{
+  "summary": {
+    "totalRevenue": 486200,
+    "revenueGrowth": "+24.6%",
+    "conversionRate": 32.4,
+    "conversionDelta": "+3.8%",
+    "avgDealCycleDays": 14,
+    "dealsClosed": 112
+  },
+  "monthlyReports": [
+    { "month": "Jul", "revenue": 54200, "forecast": 52000, "leads": 140, "dealsWon": 14, "conversionRate": 25.0 },
+    { "month": "Aug", "revenue": 64800, "forecast": 60000, "leads": 178, "dealsWon": 17, "conversionRate": 27.4 },
+    { "month": "Sep", "revenue": 71500, "forecast": 68000, "leads": 165, "dealsWon": 18, "conversionRate": 28.9 },
+    { "month": "Oct", "revenue": 86400, "forecast": 80000, "leads": 212, "dealsWon": 21, "conversionRate": 30.1 },
+    { "month": "Nov", "revenue": 98300, "forecast": 92000, "leads": 248, "dealsWon": 20, "conversionRate": 31.2 },
+    { "month": "Dec", "revenue": 111000, "forecast": 105000, "leads": 294, "dealsWon": 22, "conversionRate": 32.4 }
+  ],
+  "leadSources": [
+    { "source": "Website", "count": 420, "revenue": 168000 },
+    { "source": "WhatsApp", "count": 315, "revenue": 128000 },
+    { "source": "Referral", "count": 198, "revenue": 94200 },
+    { "source": "Facebook", "count": 162, "revenue": 49000 },
+    { "source": "Instagram", "count": 119, "revenue": 31000 },
+    { "source": "Manual", "count": 70, "revenue": 16000 }
+  ],
+  "userPerformance": [
+    { "user": "Riya Sharma", "role": "Admin", "calls": 148, "followUps": 210, "dealsWon": 44, "revenue": 198400, "winRate": 36 },
+    { "user": "Kabir Verma", "role": "Sales Manager", "calls": 132, "followUps": 184, "dealsWon": 38, "revenue": 164200, "winRate": 33 },
+    { "user": "Ananya Rao", "role": "Sales Executive", "calls": 118, "followUps": 176, "dealsWon": 30, "revenue": 123600, "winRate": 29 }
+  ],
+  "activityHeatmap": [
+    { "day": "Mon", "slots": [4, 9, 14, 18, 12, 6] },
+    { "day": "Tue", "slots": [6, 12, 19, 22, 16, 8] },
+    { "day": "Wed", "slots": [5, 11, 16, 20, 15, 7] },
+    { "day": "Thu", "slots": [8, 15, 21, 24, 18, 9] },
+    { "day": "Fri", "slots": [7, 13, 18, 19, 11, 4] },
+    { "day": "Sat", "slots": [2, 5, 8, 7, 4, 2] }
+  ],
+  "heatmapSlots": ["9 AM", "11 AM", "1 PM", "3 PM", "5 PM", "7 PM"]
+}

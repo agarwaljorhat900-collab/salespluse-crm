@@ -1,0 +1,206 @@
+{
+  "kpis": {
+    "totalLeads": 1284,
+    "totalLeadsChange": "+14.2%",
+    "todaysCalls": 24,
+    "todaysCallsCompleted": 17,
+    "followUpsDue": 19,
+    "followUpsOverdue": 3,
+    "revenue": 148500,
+    "revenueChange": "+22.4%",
+    "conversionRate": 31.8,
+    "conversionChange": "+4.1%"
+  },
+  "monthlyLeads": [
+    { "month": "Jul", "leads": 140, "qualified": 68 },
+    { "month": "Aug", "leads": 178, "qualified": 89 },
+    { "month": "Sep", "leads": 165, "qualified": 84 },
+    { "month": "Oct", "leads": 212, "qualified": 114 },
+    { "month": "Nov", "leads": 248, "qualified": 139 },
+    { "month": "Dec", "leads": 294, "qualified": 168 }
+  ],
+  "salesFunnel": [
+    { "stage": "New Leads", "count": 420, "value": 210000 },
+    { "stage": "Contacted", "count": 310, "value": 168000 },
+    { "stage": "Qualified", "count": 205, "value": 128000 },
+    { "stage": "Proposal", "count": 124, "value": 92000 },
+    { "stage": "Closed Won", "count": 78, "value": 64500 }
+  ],
+  "performance": [
+    { "week": "W1", "target": 32000, "achieved": 29500 },
+    { "week": "W2", "target": 35000, "achieved": 38200 },
+    { "week": "W3", "target": 38000, "achieved": 36900 },
+    { "week": "W4", "target": 42000, "achieved": 43900 }
+  ],
+  "recentActivities": [
+    {
+      "id": "act-1",
+      "type": "whatsapp",
+      "title": "WhatsApp proposal deck delivered",
+      "actor": "Riya Sharma",
+      "target": "Aarav Mehta (KiteFlow)",
+      "time": "12 mins ago"
+    },
+    {
+      "id": "act-2",
+      "type": "call",
+      "title": "Completed 18-min discovery call",
+      "actor": "Kabir Verma",
+      "target": "Marcus Vance (Apex Hardware)",
+      "time": "45 mins ago"
+    },
+    {
+      "id": "act-3",
+      "type": "deal",
+      "title": "Moved deal to Closed Won ($19,800)",
+      "actor": "Kabir Verma",
+      "target": "Daniel Chen (Lumina Health)",
+      "time": "2 hours ago"
+    },
+    {
+      "id": "act-4",
+      "type": "email",
+      "title": "Sent onboarding checklist email",
+      "actor": "Ananya Rao",
+      "target": "Elena Rostova (Northstar Studio)",
+      "time": "4 hours ago"
+    },
+    {
+      "id": "act-5",
+      "type": "lead",
+      "title": "New referral lead assigned",
+      "actor": "System",
+      "target": "Priya Nair → Ananya Rao",
+      "time": "5 hours ago"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "notif-1",
+      "title": "Follow-up due in 20 mins",
+      "description": "Call Aarav Mehta regarding revised proposal timeline.",
+      "time": "Just now",
+      "unread": true
+    },
+    {
+      "id": "notif-2",
+      "title": "WhatsApp reply received",
+      "description": "Elena Rostova replied: 'Tomorrow at 11 AM works!'",
+      "time": "18m ago",
+      "unread": true
+    },
+    {
+      "id": "notif-3",
+      "title": "Deal stage updated",
+      "description": "Lumina Health marked as Won ($19,800).",
+      "time": "2h ago",
+      "unread": false
+    }
+  ],
+  "customers": [
+    {
+      "id": "cust-1",
+      "name": "Daniel Chen",
+      "company": "Lumina Health",
+      "email": "dchen@luminahealth.co",
+      "phone": "+1 650 401 7742",
+      "lifetimeValue": 19800,
+      "status": "Active",
+      "accountOwner": "Kabir Verma",
+      "lastInteraction": "1 day ago"
+    },
+    {
+      "id": "cust-2",
+      "name": "Meera Patel",
+      "company": "Veloce Commerce",
+      "email": "meera@veloce.io",
+      "phone": "+91 98204 11900",
+      "lifetimeValue": 32400,
+      "status": "Active",
+      "accountOwner": "Riya Sharma",
+      "lastInteraction": "3 days ago"
+    },
+    {
+      "id": "cust-3",
+      "name": "Lucas Meyer",
+      "company": "Nordic Freight",
+      "email": "lucas@nordicfreight.eu",
+      "phone": "+49 170 4498120",
+      "lifetimeValue": 14200,
+      "status": "Onboarding",
+      "accountOwner": "Ananya Rao",
+      "lastInteraction": "5 hours ago"
+    },
+    {
+      "id": "cust-4",
+      "name": "Hannah Kim",
+      "company": "Beacon Studio",
+      "email": "hannah@beaconstudio.co",
+      "phone": "+1 212 555 0198",
+      "lifetimeValue": 9600,
+      "status": "At Risk",
+      "accountOwner": "Riya Sharma",
+      "lastInteraction": "12 days ago"
+    }
+  ],
+  "calendarEvents": [
+    {
+      "id": "cal-1",
+      "title": "Proposal Walkthrough — KiteFlow",
+      "date": "Today",
+      "time": "4:00 PM – 4:30 PM",
+      "type": "Video Call",
+      "attendee": "Aarav Mehta"
+    },
+    {
+      "id": "cal-2",
+      "title": "Discovery Call — Apex Hardware",
+      "date": "Today",
+      "time": "5:30 PM – 6:00 PM",
+      "type": "Phone Call",
+      "attendee": "Marcus Vance"
+    },
+    {
+      "id": "cal-3",
+      "title": "WhatsApp Demo Check-in",
+      "date": "Tomorrow",
+      "time": "11:00 AM – 11:20 AM",
+      "type": "Demo",
+      "attendee": "Elena Rostova"
+    },
+    {
+      "id": "cal-4",
+      "title": "Weekly Pipeline Review",
+      "date": "Friday",
+      "time": "10:00 AM – 10:45 AM",
+      "type": "Internal",
+      "attendee": "All Sales Reps"
+    }
+  ],
+  "emailCampaigns": [
+    {
+      "id": "em-1",
+      "subject": "Quick follow-up on your SalesPulse walkthrough",
+      "recipientGroup": "Proposal Sent (14 leads)",
+      "openRate": "68%",
+      "replyRate": "24%",
+      "status": "Active"
+    },
+    {
+      "id": "em-2",
+      "subject": "3 ways teams cut missed follow-ups in half",
+      "recipientGroup": "New Leads (42 leads)",
+      "openRate": "54%",
+      "replyRate": "16%",
+      "status": "Scheduled"
+    },
+    {
+      "id": "em-3",
+      "subject": "Welcome to SalesPulse — your onboarding checklist",
+      "recipientGroup": "Closed Won (8 customers)",
+      "openRate": "91%",
+      "replyRate": "42%",
+      "status": "Completed"
+    }
+  ]
+}
